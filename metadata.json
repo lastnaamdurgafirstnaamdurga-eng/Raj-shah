@@ -1,0 +1,8 @@
+{
+  "name": "Om Yog Wellness",
+  "description": "Premium home yoga classes and personalized wellness coaching in Gurgaon. Handcrafted luxury yoga experiences to transform mind, body, and life from the comfort of your home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
